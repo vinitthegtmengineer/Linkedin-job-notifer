@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-braze-4432818202": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-talent-forge-group-4493535822": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-mofawtar-4493656891": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-atheel-cx-4493622579": 1,
-    "https://www.linkedin.com/jobs/view/business-development-associate-at-rival-technologies-4492641916": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-german-speaking-at-elastic-4493620684": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-ososs%e2%84%a2-4492601077": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-poland-at-creatio-4414160948": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-marco-technologies-4484566992": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-enterprise-at-fivetran-4493667708": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-marco-technologies-4485115460": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/community-relations-specialist-at-lowell-community-health-center-4499278762": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-evlo-ai-4498609933": 1,
     "https://www.linkedin.com/jobs/view/community-liaison-hospice-at-hospice-of-the-midwest-4499434369": 1,
-    "https://www.linkedin.com/jobs/view/community-liaison-hospice-at-hospice-of-the-midwest-4499437129": 1
+    "https://www.linkedin.com/jobs/view/community-liaison-hospice-at-hospice-of-the-midwest-4499437129": 1,
+    "https://www.linkedin.com/jobs/view/senior-growth-ops-at-pennylane-4499409842": 1,
+    "https://www.linkedin.com/jobs/view/growth-operations-engineer-at-peerspace-4486312864": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-tailscale-4496823656": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-tailscale-4496836075": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-neuraltrust-4498472173": 1,
+    "https://www.linkedin.com/jobs/view/gtm-revops-engineer-at-aspire-4486840468": 1,
+    "https://www.linkedin.com/jobs/view/medical-representative-partnership-associate-at-kare-reach-4496871770": 1,
+    "https://www.linkedin.com/jobs/view/community-liaison-hospice-at-adoration-health-4496847907": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4085,13 +4085,14 @@
     "gtm engineer|||miter": "2026-12-07T23:41:53.452Z",
     "gtm engineer|||peri": "2026-12-07T23:41:54.917Z",
     "gtm engineer , sr. manager|||linx security": "2026-12-07T23:41:56.383Z",
-    "community outreach specialist (bilingual) - pace|||empath health": "2026-12-07T23:41:57.844Z"
+    "community outreach specialist (bilingual) - pace|||empath health": "2026-12-07T23:41:57.844Z",
+    "gtm engineer|||tailscale": "2026-12-08T08:39:40.455Z"
   },
   "stats": {
-    "date": "2026-12-07",
-    "cyclesToday": 3,
-    "matchedToday": 5,
-    "sentToday": 5,
+    "date": "2026-12-08",
+    "cyclesToday": 1,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
