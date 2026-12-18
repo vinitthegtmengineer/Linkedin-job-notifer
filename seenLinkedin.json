@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-enterprise-at-h-company-4487822967": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489638338": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-appfire-4470925453": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-easygenerator-4497637738": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4495442204": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-gtm-at-brivo-4497834471": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-nyc-at-hyro-4497615730": 1,
-    "https://www.linkedin.com/jobs/view/product-marketer-at-exacare-ai-4497110335": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-intrepid-asia-4489920638": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-dym-medical-center-vietnam-co-ltd-4497105294": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-expressearth-4497121835": 1,
     "https://www.linkedin.com/jobs/view/programmatic-executive-at-jellyfish-4498133535": 1,
     "https://www.linkedin.com/jobs/view/executive-loyalty-marketing-at-marina-bay-sands-4497630736": 1,
     "https://www.linkedin.com/jobs/view/programmatic-executive-at-jellyfish-4498141155": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/community-engagement-specialist-bilingual-english-spanish-at-wider-circle-4503764398": 1,
     "https://www.linkedin.com/jobs/view/community-engagement-specialist-bilingual-english-spanish-at-wider-circle-4503752807": 1,
     "https://www.linkedin.com/jobs/view/community-ambassador-at-taskus-4502034300": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-us-at-elevance-health-4495079147": 1
+    "https://www.linkedin.com/jobs/view/outreach-specialist-us-at-elevance-health-4495079147": 1,
+    "https://www.linkedin.com/jobs/view/ecommerce-specialist-at-carpenter-co-4503928829": 1,
+    "https://www.linkedin.com/jobs/view/auxiliar-ped-i-at-klabin-4504175174": 1,
+    "https://www.linkedin.com/jobs/view/junior-va-konsult-till-ume%c3%a5-lule%c3%a5-skellefte%c3%a5-och-kiruna-at-sweco-4502041462": 1,
+    "https://www.linkedin.com/jobs/view/teknikansvarig-milj%c3%b6-och-uppdragsledare-inom-f%c3%b6rorenade-omr%c3%a5den-at-ramboll-4504121523": 1,
+    "https://www.linkedin.com/jobs/view/product-marketer-at-coinflow-4502568426": 1,
+    "https://www.linkedin.com/jobs/view/06-business-development-representative-fully-remote-usd-payments-at-voxidea-4504151608": 1,
+    "https://www.linkedin.com/jobs/view/sdr-appointment-setter-b2b-at-decupler-4504113281": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-nutritics-4502548467": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-servicenow-4498167728": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-salesforce-4442568959": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-zilch-4493827683": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4123,7 +4123,7 @@
   },
   "stats": {
     "date": "2026-12-18",
-    "cyclesToday": 4,
+    "cyclesToday": 5,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
