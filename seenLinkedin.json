@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/especialista-profesional-en-suelos-canteras-y-fuentes-de-agua-at-evaluar-4498536445": 1,
-    "https://www.linkedin.com/jobs/view/search-engine-optimization-specialist-at-scalup-4497521346": 1,
-    "https://www.linkedin.com/jobs/view/sales-admixture-engineer-specialist-at-eversafe-solution-co-ltd-4497369953": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4498558429": 1,
-    "https://www.linkedin.com/jobs/view/exterior-bottoms-at-clayton-4497563396": 1,
-    "https://www.linkedin.com/jobs/view/exterior-tops-at-clayton-4497569012": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4498564362": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4498565435": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4498563424": 1,
-    "https://www.linkedin.com/jobs/view/partition-set-at-clayton-4497551872": 1,
-    "https://www.linkedin.com/jobs/view/cabinet-shop-at-clayton-4497368501": 1,
-    "https://www.linkedin.com/jobs/view/auxiliar-de-pedreiro-at-moda-center-santa-cruz-4498572658": 1,
-    "https://www.linkedin.com/jobs/view/ma%c3%a7on-coffreur-at-groupe-roger-martin-4497539260": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-core-products-at-abnormal-ai-4498804135": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-money-movement-at-rain-4463912993": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-corporates-saas-at-thomson-reuters-4489571006": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-kl-melaka-johor-bahru-penang-sabah-sarawak-at-onecredit-4495782355": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/oliver-wyman-marketing-manager-at-oliver-wyman-4504190336": 1,
     "https://www.linkedin.com/jobs/view/channel-marketing-manager-paid-media-banking-industry-at-flagstar-bank-4504337811": 1,
     "https://www.linkedin.com/jobs/view/sr-marketing-operations-technologist-at-merge-4504190350": 1,
-    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504166798": 1
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504166798": 1,
+    "https://www.linkedin.com/jobs/view/%e5%96%b7%e5%a2%a8%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e6%8a%80%e6%9c%af%e6%9c%8d%e5%8a%a1%ef%bc%89-at-%e5%8d%a1%e5%8d%9a%e7%89%b9-%e4%b8%ad%e5%9b%bd-%e6%8a%95%e8%b5%84%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503326319": 1,
+    "https://www.linkedin.com/jobs/view/director-of-product-marketing-saas-m365-at-rubrik-4504305042": 1,
+    "https://www.linkedin.com/jobs/view/regional-product-marketing-manager-latin-america-at-stripe-4488056725": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4503390024": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-techlorence-4502802216": 1,
+    "https://www.linkedin.com/jobs/view/senior-analyst-marketing-at-bank-of-hawaii-4476547717": 1,
+    "https://www.linkedin.com/jobs/view/setter-b2b-t%c3%a9l%c3%a9prospecteur-%e2%80%93-march%c3%a9-canadien-crm-ia-at-lemay-consulting-4504373773": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-newcastle-at-blacksmith-agency-4504364712": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-welkom-at-blacksmith-agency-4504372430": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-1-at-linkedin-4480157427": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-welfare-napoli-at-satispay-4439955878": 1,
+    "https://www.linkedin.com/jobs/view/account-executive-at-nexstar-media-group-inc-4478491742": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-at-alteryx-4486700481": 1,
+    "https://www.linkedin.com/jobs/view/consultor-comercial-executivo-de-contas-at-crp-computadores-4502599484": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4126,7 +4126,7 @@
   },
   "stats": {
     "date": "2026-12-19",
-    "cyclesToday": 5,
+    "cyclesToday": 6,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
