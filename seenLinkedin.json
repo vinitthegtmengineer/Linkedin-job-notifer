@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operador-a-olla-revolvedora-at-holcim-m%c3%a9xico-4474364735": 1,
-    "https://www.linkedin.com/jobs/view/machine-operator-i-at-westlake-royal-building-products-4408932477": 1,
-    "https://www.linkedin.com/jobs/view/arkhola-union-batch-lead-fort-smith-ar-%241500-sign-on-bonus-at-apac-central-4496196313": 1,
-    "https://www.linkedin.com/jobs/view/%e7%bc%9d%e7%b1%bb%e7%a0%94%e5%8f%91%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%9b%b7%e5%b8%9d%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e5%bb%ba%e7%ad%91%e6%9d%90%e6%96%99%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4496174811": 1,
-    "https://www.linkedin.com/jobs/view/formulation-chemist-technical-co-founder-crop-nutrition-weed-control-at-crosslinked-4497768654": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b9%b2%e7%b2%89%e7%a0%94%e5%8f%91%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%9b%b7%e5%b8%9d%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e5%bb%ba%e7%ad%91%e6%9d%90%e6%96%99%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4496196034": 1,
-    "https://www.linkedin.com/jobs/view/senior-restoration-crew-leader-environmental-specialist-south-st-paul-mn-at-the-davey-tree-expert-company-4498922719": 1,
-    "https://www.linkedin.com/jobs/view/senior-staff-scientist-at-championx-4462540178": 1,
     "https://www.linkedin.com/jobs/view/sr-chemist-%e2%80%93-colorant-%e8%89%b2%e6%b5%86%e5%bc%80%e5%8f%91-at-%e5%b9%bf%e5%b7%9e%e6%a2%a6%e7%91%9e%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4496179730": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4498942747": 1,
     "https://www.linkedin.com/jobs/view/ma%c3%a7on-atelier-h-f-4497769252": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-dynatrace-4443335717": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-dialpad-4488445471": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-benefits-insurance-february-2027-at-cbiz-4479396347": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-navan-4444942060": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-navan-4444942060": 1,
+    "https://www.linkedin.com/jobs/view/operator-operatorka-r%c3%b3wniarki-at-praca-pl-4504535419": 1,
+    "https://www.linkedin.com/jobs/view/admissions-counselor-at-clarke-university-4504541039": 1,
+    "https://www.linkedin.com/jobs/view/design-mechanical-engineer-at-ecolab-4504529191": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-gtm-ops-at-clay-4470065694": 1,
+    "https://www.linkedin.com/jobs/view/inside-sales-business-development-representative-bdr-m-w-d-at-dexter-health-4502831699": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-specialist-at-wsp-in-the-u-s-4452681625": 1,
+    "https://www.linkedin.com/jobs/view/community-liaison-at-oceans-healthcare-4503372335": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-telefonvertrieb-m-w-d-at-dexter-health-4502845075": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4128,13 +4128,14 @@
     "go-to-market (gtm) growth manager|||trsb inc.": "2026-12-20T14:51:03.105Z",
     "gtm specialist (latam, remote)|||growthassistant": "2026-12-20T14:51:04.638Z",
     "community health outreach specialist|||valle del sol": "2026-12-20T14:51:06.171Z",
-    "ai ops engineer (gtm) - mid level|||orbital": "2026-12-20T19:07:39.844Z"
+    "ai ops engineer (gtm) - mid level|||orbital": "2026-12-20T19:07:39.844Z",
+    "software engineer, gtm ops|||clay": "2026-12-20T22:20:14.791Z"
   },
   "stats": {
     "date": "2026-12-20",
-    "cyclesToday": 4,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 5,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
