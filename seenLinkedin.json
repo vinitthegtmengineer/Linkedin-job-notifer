@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/pre-sales-engineer-at-sginnovate-4496999454": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-partnerships-integrations-at-1password-4504176974": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-partnerships-integrations-at-1password-4504179863": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4502566860": 1,
-    "https://www.linkedin.com/jobs/view/omnichannel-campaign-executive-at-lnvs-fintech-4502060799": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-curd-rice-4502925928": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-1%2b-yoe-at-synergix-viet-nam-4502915462": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-4502043643": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-social-at-live-nation-entertainment-4504126067": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-cr8-advertising-pvt-ltd-4502510085": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505476273": 1,
     "https://www.linkedin.com/jobs/view/corporate-sales-development-representative-at-classpass-4498998574": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-australia-at-soti-4499249114": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-san-francisco-ca-at-box-4506883271": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-san-francisco-ca-at-box-4506883271": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-usina-de-concreto-at-jobbol-4507001492": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-usina-de-concreto-at-jobbol-4507006265": 1,
+    "https://www.linkedin.com/jobs/view/landfill-equipment-operator-at-dekalb-county-government-4505046691": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505060430": 1,
+    "https://www.linkedin.com/jobs/view/outreach-executive-at-oak-street-health-part-of-cvs-health-4507010314": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-shields-group-search-4502469492": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-and-member-specialist-at-24-hour-fitness-4505825946": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4175,7 +4175,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 1,
+    "cyclesToday": 2,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
