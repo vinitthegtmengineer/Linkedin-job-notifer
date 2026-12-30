@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-ce-consultant-at-delaware-the-netherlands-4359606419": 1,
-    "https://www.linkedin.com/jobs/view/manufacturing-consultant-in-public-cloud-at-delaware-the-netherlands-4206647747": 1,
-    "https://www.linkedin.com/jobs/view/senior-process-manager-at-eclerx-4488145773": 1,
-    "https://www.linkedin.com/jobs/view/production-specialist-at-curriculum-associates-4477340106": 1,
-    "https://www.linkedin.com/jobs/view/ops-recruiter-at-clay-4487357464": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-bloqueiro-at-jobbol-4504359539": 1,
-    "https://www.linkedin.com/jobs/view/meio-oficial-de-montador-de-formas-at-mrv-co-4503361347": 1,
-    "https://www.linkedin.com/jobs/view/production-team-member-at-oldcastle-infrastructure-4502588682": 1,
-    "https://www.linkedin.com/jobs/view/evergreen-helper-civil-various-projects-at-yates-construction-4268605561": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-beton-und-stahlbetonbauer-m-w-d-at-holcim-germany-4472008179": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-m-w-d-at-buena-4502807036": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4503378398": 1,
-    "https://www.linkedin.com/jobs/view/channel-sales-engineer-france-at-commvault-4486770735": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-sales-engineer-jr-parcerias-at-grupo-nexxees-4504187655": 1,
     "https://www.linkedin.com/jobs/view/senior-solutions-engineer-at-bynder-4462885953": 1,
     "https://www.linkedin.com/jobs/view/technical-marketing-engineer-robotics-china-at-nvidia-4469630086": 1,
     "https://www.linkedin.com/jobs/view/technical-marketing-engineer-service-provider-at-hewlett-packard-enterprise-4504195217": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/account-executive-2745-3-at-floodgate-medical-4507067616": 1,
     "https://www.linkedin.com/jobs/view/account-executive-martech-at-creator-co-4506237865": 1,
     "https://www.linkedin.com/jobs/view/account-executive-mid-market-at-aikido-security-4507086571": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-singapore-at-ninjaone-4491271819": 1
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-singapore-at-ninjaone-4491271819": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-chittenango-ny-at-clayton-4507359141": 1,
+    "https://www.linkedin.com/jobs/view/stukadoor-beton-cir%c3%a9-in-opheusden-axtreno-at-jobster-4506282036": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507058683": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-chittenango-ny-at-clayton-home-building-group-4506276778": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507056672": 1,
+    "https://www.linkedin.com/jobs/view/pe%c3%b3n-de-alba%c3%b1iler%c3%ada-at-grupo-aconser-4505881396": 1,
+    "https://www.linkedin.com/jobs/view/dakdekker-in-breda-axtreno-at-jobster-4506281109": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-vietnam-at-cohesity-4483536635": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-beiersdorf-4506279899": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-dwp-group-4506502169": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-luxury-google-ads-and-meta-ads-4506502544": 1,
+    "https://www.linkedin.com/jobs/view/executive-marketing-activation-at-plaza-premium-group-4497257975": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-executive-at-woofly-in-pet-care-at-home-4506511508": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-esimify-global-private-limited-4505343381": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4173,13 +4173,14 @@
     "gtm engineer - growth ai builder|||docusign": "2026-12-28T16:57:12.290Z",
     "gtm engineer|||befree": "2026-12-28T16:57:13.806Z",
     "product gtm activation manager - vois|||vois": "2026-12-29T16:20:57.520Z",
-    "community outreach specialist - pace|||empath health": "2026-12-29T22:19:19.098Z"
+    "community outreach specialist - pace|||empath health": "2026-12-29T22:19:19.098Z",
+    "construction laborer/installer - chittenango, ny|||clayton home building group": "2026-12-30T10:25:22.116Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 1,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 2,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
