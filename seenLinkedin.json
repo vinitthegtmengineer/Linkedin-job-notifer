@@ -1,22 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-evlo-ai-4503381370": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-nexhealth-4375173750": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-brandwatch-4480532099": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-benelux-market-at-sensorfact-4376827095": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-bdr-fintech-payouts-business-development-represenative-at-talentir-4502826188": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-finquery-4442471727": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-gitlab-4480533514": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-remote-welkom-at-blacksmith-agency-4504370486": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-equip-4480597264": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-at-wounded-warrior-project-4488198618": 1,
-    "https://www.linkedin.com/jobs/view/community-business-development-rep-washington-at-scan-4462772572": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-enterprise-north-america-at-joveo-4502824076": 1,
-    "https://www.linkedin.com/jobs/view/merchant-acquisition-specialist-at-ozow-4504349996": 1,
-    "https://www.linkedin.com/jobs/view/gtm-specialist-latam-remote-at-growthassistant-4504387479": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-warp-4486628886": 1,
-    "https://www.linkedin.com/jobs/view/community-health-outreach-specialist-at-valle-del-sol-4503398081": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-specialist-at-wsp-in-the-u-s-4452685545": 1,
     "https://www.linkedin.com/jobs/view/community-liaison-at-oceans-healthcare-4503370479": 1,
     "https://www.linkedin.com/jobs/view/patient-engagement-specialist-ii-pace-college-grove-at-family-health-centers-of-san-diego-4479638717": 1,
     "https://www.linkedin.com/jobs/view/outreach-operations-specialist-with-french-language-at-cognizant-4469689477": 1,
@@ -1999,7 +1982,24 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-at-auros-4506005120": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-cohere-4499719446": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-bdr-at-xplor-technologies-4336787719": 1,
-    "https://www.linkedin.com/jobs/view/inside-sales-representative-at-cloudera-4491843416": 1
+    "https://www.linkedin.com/jobs/view/inside-sales-representative-at-cloudera-4491843416": 1,
+    "https://www.linkedin.com/jobs/view/batch-person-at-cemex-us-4499102266": 1,
+    "https://www.linkedin.com/jobs/view/procesoperator-b-cement-5-ploegen-vapro-b-vereist-tot-%e2%82%ac-5-500-incl-toeslag-at-booston-io-4506766639": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-at-oldcastle-apg-4506015030": 1,
+    "https://www.linkedin.com/jobs/view/production-operator-at-wilbert-funeral-services-inc-4501374642": 1,
+    "https://www.linkedin.com/jobs/view/operator-operatorka-proces%c3%b3w-chemicznych-at-collins-aerospace-4500865576": 1,
+    "https://www.linkedin.com/jobs/view/operador-maquinas-florestais-ii-at-klabin-4507388379": 1,
+    "https://www.linkedin.com/jobs/view/ekstr%c3%bczyon-%c3%a7%c4%b1k%c4%b1%c5%9f-ve-kesim-operat%c3%b6r%c3%bc-at-booston-io-4506776360": 1,
+    "https://www.linkedin.com/jobs/view/castings-utility-operator-at-widia-4507106079": 1,
+    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-growth-systems-at-microsoft-4484489382": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-analyst-at-prophix-4499757882": 1,
+    "https://www.linkedin.com/jobs/view/marketing-audience-management-lead-analyst-at-citi-4499729087": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-amerisure-insurance-4492768021": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-theguarantors-4476931766": 1,
+    "https://www.linkedin.com/jobs/view/marketing-gtm-operations-lead-hybrid-at-opentable-4484132951": 1,
+    "https://www.linkedin.com/jobs/view/expert-campaign-operations-at-sanofi-4500878415": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4507100391": 1,
+    "https://www.linkedin.com/jobs/view/campaign-operations-manager-at-ismg-4484285418": 1
   },
   "sentTitles": {
     "gtm engineer - ecosystem|||clay": "2026-06-09T17:37:06.071Z",
@@ -4180,13 +4180,14 @@
     "gtm engineer|||karomia": "2026-12-30T17:54:07.309Z",
     "gtm engineer (sales assist)|||clay": "2026-12-31T19:05:04.218Z",
     "partner manager, solution partners|||clay": "2026-12-31T19:05:05.770Z",
-    "account executive (gtme - new business)|||clay": "2027-01-01T15:59:03.692Z"
+    "account executive (gtme - new business)|||clay": "2027-01-01T15:59:03.692Z",
+    "marketing & gtm operations lead (hybrid)|||opentable": "2027-01-01T22:06:13.706Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 3,
-    "matchedToday": 1,
-    "sentToday": 1,
+    "cyclesToday": 4,
+    "matchedToday": 2,
+    "sentToday": 2,
     "lastSummaryDate": ""
   }
 }
